@@ -16,7 +16,6 @@ export default defineNuxtConfig({
     plugins: [tailwindcss()]
   },
   routeRules: {
-    '/uptownid': { redirect: '/uptownid/' },
     '/uptownid/**': { proxy: 'https://uptownid.vercel.app/uptownid/**' }
   }
 })
