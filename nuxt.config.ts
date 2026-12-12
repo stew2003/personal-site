@@ -14,5 +14,9 @@ export default defineNuxtConfig({
   },
   vite: {
     plugins: [tailwindcss()]
+  },
+  routeRules: {
+    '/uptownid': { redirect: '/uptownid/' },
+    '/uptownid/**': { proxy: 'https://<project>.vercel.app/uptownid/**' }
   }
 })
