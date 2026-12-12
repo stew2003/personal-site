@@ -17,6 +17,6 @@ export default defineNuxtConfig({
   },
   routeRules: {
     '/uptownid': { redirect: '/uptownid/' },
-    '/uptownid/**': { proxy: 'https://<project>.vercel.app/uptownid/**' }
+    '/uptownid/**': { proxy: 'https://uptownid.vercel.app/uptownid/**' }
   }
 })
